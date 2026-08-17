@@ -1,0 +1,11 @@
+{
+  "name": "demo_app (Rails 3.2)",
+  "install": ".cursor/scripts/install.sh",
+  "terminals": [
+    {
+      "name": "rails",
+      "command": "export PATH=\"$HOME/.rbenv/bin:$PATH\" && eval \"$(rbenv init - bash)\" && cd /workspace && bundle exec rails server -b 0.0.0.0 -p 3000"
+    }
+  ],
+  "ports": [3000]
+}
